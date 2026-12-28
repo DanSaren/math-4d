@@ -1,0 +1,38 @@
+{
+  "name": "math-4d",
+  "version": "1.0.0",
+  "description": "An interactive, visual study companion for TMA4135 Matematikk 4D.",
+  "private": true,
+  "type": "module",
+  "repository": "github:DanSaren/math-4d",
+  "homepage": "https://dansaren.github.io/math-4d/",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "node --test \"tests/*.test.ts\"",
+    "e2e": "node --test \"e2e/*.test.ts\"",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "check": "npm run lint && tsc && npm test"
+  },
+  "dependencies": {
+    "katex": "^0.19.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@types/katex": "^0.16.8",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
